@@ -1,0 +1,10 @@
+streamlit
+pandas
+plotly
+yfinance
+openai
+requests
+streamlit-screen-stats
+beautifulsoup4
+lxml
+feedparser
